@@ -1,0 +1,256 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Туризм в Казахстане</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: linear-gradient(to bottom, #eef3f8, #ffffff);
+      color: #1a2a3a;
+      margin: 0;
+    }
+
+    /* HEADER */
+    .hero {
+      height: 65vh;
+      background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 40, 0.45);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 {
+      font-size: 3.3rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .btn-main {
+      background: #007bff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    .btn-main:hover { background: #005fcc; }
+
+    /* CONTENT */
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #003d80;
+    }
+
+    .container-custom {
+      max-width: 1200px;
+      padding: 40px 20px;
+      margin: auto;
+    }
+
+    /* Cards modern style */
+    .card {
+      border: none;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: .3s;
+    }
+    .card img {
+      border-radius: 0;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    }
+
+    /* TABLE modern */
+    .table-modern {
+      border-collapse: separate;
+      border-spacing: 0 10px;
+    }
+    .table-modern tbody tr {
+      background: #f7faff;
+      border-radius: 12px;
+    }
+    .table-modern td, .table-modern th {
+      border: none !important;
+      padding: 15px 20px !important;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #003366;
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#">
+      <i class="fa-solid fa-mountain-sun me-2"></i>Казахстан Туризм
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="menu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="#places">Места</a></li>
+        <li class="nav-item"><a class="nav-link" href="#prices">Цены</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero" data-aos="fade-in">
+  <div class="hero-content">
+    <h1>Открой Казахстан</h1>
+    <p>Путешествия в страну гор, степей и будущего</p>
+    <a href="#places" class="btn-main mt-3">Популярные места</a>
+  </div>
+</div>
+
+<div class="container-custom">
+
+  <!-- PLACES -->
+  <h2 class="section-title" id="places" data-aos="fade-up">Популярные направления</h2>
+
+  <div class="row g-4">
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/7c/c8/2e/7cc82e57d54ffac99aa667b7dbd9b79a.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Астана</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/02/aa/6e/02aa6e81ed05465f446bb1ecefa0647d.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Алматы</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/76/e5/e2/76e5e211f2b637f2d7b806fc7a60d4f3.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Кольсай</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/d1/99/6d/d1996d2900ec79db5dd48eecda292e8f.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Чарын</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- VIDEO -->
+  <h2 class="section-title mt-5" data-aos="fade-up">Видео о Казахстане</h2>
+  <iframe width="100%" height="380" class="rounded shadow"
+        src="https://www.youtube.com/embed/vI-VCTcnI_Y"
+        allowfullscreen data-aos="zoom-in"></iframe>
+
+
+  <!-- PRICES -->
+  <h2 class="section-title mt-5" id="prices" data-aos="fade-up">Средние цены на туры</h2>
+
+  <table class="table-modern w-100" data-aos="fade-up">
+    <thead>
+      <tr>
+        <th>Направление</th>
+        <th>Длительность</th>
+        <th>Цена</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Астана</td><td>3 дня</td><td>45 000 ₸</td></tr>
+      <tr><td>Алматы</td><td>5 дней</td><td>85 000 ₸</td></tr>
+      <tr><td>Кольсай</td><td>2 дня</td><td>55 000 ₸</td></tr>
+      <tr><td>Чарын</td><td>1 день</td><td>25 000 ₸</td></tr>
+      <tr><td>Байконур</td><td>4 дня</td><td>120 000 ₸</td></tr>
+    </tbody>
+  </table>
+
+
+  <!-- CONTACT -->
+  <h2 class="section-title mt-5" id="contact" data-aos="fade-up">Связаться с нами</h2>
+
+  <form class="mt-3 mx-auto" style="max-width: 500px;" data-aos="fade-up">
+    <input class="form-control mb-3" type="text" placeholder="Ваше имя" required>
+    <input class="form-control mb-3" type="email" placeholder="Email" required>
+
+    <select class="form-select mb-3">
+      <option>Астана</option>
+      <option>Алматы</option>
+      <option>Кольсай</option>
+      <option>Чарын</option>
+      <option>Байконур</option>
+    </select>
+
+    <textarea class="form-control mb-3" placeholder="Сообщение" rows="4"></textarea>
+
+    <button class="btn-main w-100">Отправить</button>
+  </form>
+
+</div>
+
+<footer>
+  © 2025 Туризм в Казахстане — Путешествуй красиво
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 900, once: true });
+</script>
+
+</body>
+</html>
